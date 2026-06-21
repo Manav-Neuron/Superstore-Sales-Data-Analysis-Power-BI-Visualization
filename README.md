@@ -9,6 +9,7 @@ Understand customer purchasing patterns.
 Evaluate shipping modes and their impact on sales.
 
 Tools Used
+Python
 Power BI – Data visualization and dashboard creation
 Power Query – Data cleaning and transformation
 DAX – Measures and calculated columns
